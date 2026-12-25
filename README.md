@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/logo.svg" alt="anti-ai-slop logo" width="160">
+</p>
+
 # anti-ai-slop
 
 Audit a creator's **script, design, or video** for AI-slop signals before
